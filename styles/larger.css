@@ -1,0 +1,43 @@
+@media screen and (min-width: 40rem) {
+
+  /* ==========================================
+     Navigation
+     ========================================== */
+  nav {
+    display: block;
+  }
+
+  nav ul {
+    display: flex;
+    margin-left: 10px;
+  }
+
+  nav a {
+    padding: 0.6rem 20px;
+  }
+
+  /* ==========================================
+     Header: drop the hamburger column
+     ========================================== */
+  header {
+    grid-template-columns: 40px 1fr 44px;
+  }
+
+  /* ==========================================
+     Hamburger
+     ========================================== */
+  .hamburger {
+    display: none;
+  }
+
+  /* ==========================================
+     Max width
+     ========================================== */
+  header,
+  nav,
+  main,
+  footer {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
